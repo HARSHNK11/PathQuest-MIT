@@ -60,7 +60,7 @@ src/
 - **BFS:** Frontier is a FIFO **queue**; first path to goal is shortest in **unweighted** 4-connected grids.
 - **A\*:** **f = g + h**, **h** = Manhattan distance to goal; open set with tie-breaking on **h**.
 
-##Sample Output
+## Sample Output
 
 
 <img width="1857" height="948" alt="image" src="https://github.com/user-attachments/assets/2933c36b-fc5e-4978-aa3c-97e21b150234" />
