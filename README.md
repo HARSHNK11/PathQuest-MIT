@@ -1,12 +1,12 @@
 # PathQuest MIT — Campus Pathfinding Visualizer
 
-Interactive **25×50 grid** visualizer for **Manipal Institute of Technology (MIT)**-style campus pathfinding. Compare **BFS** (uninformed, queue-based) and **A\*** (informed, **Manhattan distance** heuristic) for AI coursework (e.g. CO2/CO3: uninformed vs informed search).
+Interactive **25×50 grid** visualizer for **Manipal Institute of Technology (MIT)**-style campus pathfinding. Compare **BFS** (uninformed, queue-based) and **A\*** (informed, **Manhattan distance** heuristic).
 
 ## Features
 
 - **Landmarks** for start/goal (e.g. Hostel 10th Block, Academic Block 5, Food Court 2)
 - **Drag** to paint walls; **Shift + drag** to erase
-- **Run BFS**, **`Run A*`**, or **Compare both** (BFS stays visible while A* runs; dual path/visited colors)
+- **Run BFS**, Run A\*, or **Compare both** (BFS stays visible while A* runs; dual path/visited colors)
 - **Analytics**: time taken (animation), nodes visited, shortest path distance; **side-by-side** table after compare
 - **Manipal blue / orange** theme, **Tailwind CSS**, fixed-step animation pacing
 
@@ -60,16 +60,6 @@ src/
 - **BFS:** Frontier is a FIFO **queue**; first path to goal is shortest in **unweighted** 4-connected grids.
 - **A\*:** **f = g + h**, **h** = Manhattan distance to goal; open set with tie-breaking on **h**.
 
-## Pushing to a new remote
-
-```bash
-git init   # skip if already a repo
-git add .
-git commit -m "Initial commit: PathQuest MIT pathfinding visualizer"
-git branch -M main
-git remote add origin <your-repo-url>
-git push -u origin main
-```
 
 ## License
 
