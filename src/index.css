@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-manipal-blue: #003d82;
+  --color-manipal-blue-dark: #002a5c;
+  --color-manipal-blue-muted: #1e5a9e;
+  --color-manipal-orange: #f37021;
+  --color-manipal-orange-dark: #d85a12;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100vh;
+}
